@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">一路聊</string>
+    <color name="mint">#6BE7C7</color>
+    <color name="ink">#0C151B</color>
+    <style name="AppTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowBackground">@color/ink</item>
+        <item name="android:colorAccent">@color/mint</item>
+        <item name="android:colorPrimary">#215849</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+    <style name="CarTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:colorAccent">@color/mint</item>
+        <item name="android:colorPrimary">#136F60</item>
+    </style>
+</resources>

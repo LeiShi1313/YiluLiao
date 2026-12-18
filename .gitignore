@@ -1,0 +1,26 @@
+# Build outputs and local signing material
+/build/
+**/signing/
+*.apk
+*.aab
+*.idsig
+*.keystore
+*.p12
+*.jks
+*.pem
+*.key
+password
+local.properties
+.env
+.env.*
+
+# Offline test cache, screenshots and logs
+/tests/runtime/smoke/
+/tests/runtime/deps/
+/tests/runtime/poms/
+/tests/runtime/*.png
+*.class
+*.log
+__pycache__/
+.DS_Store
+.idea/
